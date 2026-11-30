@@ -39,6 +39,22 @@ If useful roles are available, it shows only the ones matching your preferences.
 
 A sentence or two is enough to begin. You can also share relevant material, such as a resume, cover letter, or notes from previous applications to use as it evaluates job opportunities.
 
+## What to give it
+
+The brief — what you want, written down — is the only thing a posting is judged against, so it carries the whole search. A first version needs five lines: the role, the location, a compensation floor, and one or two dealbreakers.
+
+| Bring | Why it matters |
+|---|---|
+| Role, level, and scope | What gets searched, and what an individual contributor's job versus a manager's job filters out |
+| Location and work authorization | Remote in which country is a different search from remote anywhere; postings rarely state the paperwork |
+| A compensation floor, in words | Ranges are read as text, never compared arithmetically, so "at least ~$180K base" is the form that works |
+| Dealbreakers | Each one is a binary check that rules a posting out on sight |
+| A resume or notes, optionally | Background evidence: it sharpens the judgment of whether a posting fits your experience, and never becomes a requirement on its own |
+
+Say what you want in observable terms — "no on-call rotation", "fewer than 20 people", "a path to staff" — rather than in feelings; a posting's text can be checked against the first kind and not the second. Everything else can be added later by talking to the agent.
+
+The full checklist, dimension by dimension, is in [What to have ready before your first search](docs/INTAKE.md).
+
 ## What a run looks like
 
 ```text
